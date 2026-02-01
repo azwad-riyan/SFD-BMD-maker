@@ -1,0 +1,6 @@
+@echo off
+echo Installing requirements...
+pip install -r requirements.txt
+echo Starting SFD BMD Calculator...
+streamlit run app.py
+pause
